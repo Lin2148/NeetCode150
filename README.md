@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/Lin2148/NeetCode150/tree/master/0746-min-cost-climbing-stairs) |
 | [0752-open-the-lock](https://github.com/Lin2148/NeetCode150/tree/master/0752-open-the-lock) |
 | [0846-hand-of-straights](https://github.com/Lin2148/NeetCode150/tree/master/0846-hand-of-straights) |
+| [0853-car-fleet](https://github.com/Lin2148/NeetCode150/tree/master/0853-car-fleet) |
 | [0860-lemonade-change](https://github.com/Lin2148/NeetCode150/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/Lin2148/NeetCode150/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/Lin2148/NeetCode150/tree/master/0875-koko-eating-bananas) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/Lin2148/NeetCode150/tree/master/0621-task-scheduler) |
 | [0721-accounts-merge](https://github.com/Lin2148/NeetCode150/tree/master/0721-accounts-merge) |
 | [0846-hand-of-straights](https://github.com/Lin2148/NeetCode150/tree/master/0846-hand-of-straights) |
+| [0853-car-fleet](https://github.com/Lin2148/NeetCode150/tree/master/0853-car-fleet) |
 | [0912-sort-an-array](https://github.com/Lin2148/NeetCode150/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/Lin2148/NeetCode150/tree/master/0973-k-closest-points-to-origin) |
 | [1834-single-threaded-cpu](https://github.com/Lin2148/NeetCode150/tree/master/1834-single-threaded-cpu) |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/Lin2148/NeetCode150/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Lin2148/NeetCode150/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Lin2148/NeetCode150/tree/master/0739-daily-temperatures) |
+| [0853-car-fleet](https://github.com/Lin2148/NeetCode150/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/Lin2148/NeetCode150/tree/master/0901-online-stock-span) |
 ## Linked List
 |  |
@@ -564,6 +567,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/Lin2148/NeetCode150/tree/master/0739-daily-temperatures) |
+| [0853-car-fleet](https://github.com/Lin2148/NeetCode150/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/Lin2148/NeetCode150/tree/master/0901-online-stock-span) |
 ## Doubly-Linked List
 |  |
